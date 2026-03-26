@@ -1,0 +1,8 @@
+neo4j
+streamlit
+python-dotenv
+langchain
+langchain-openai
+langchain-neo4j
+langchain-community
+
